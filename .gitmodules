@@ -1,0 +1,6 @@
+[submodule "libs/ogl"]
+	path = libs/ogl
+	url = git@github.com:Blastomanie/ogl.git
+[submodule "libs/aoc-lib"]
+	path = libs/aoc-lib
+	url = git@github.com:Blastomanie/aoc-lib.git
