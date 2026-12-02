@@ -1,4 +1,4 @@
-#include <aoc.hpp>
+#include <aoc/aoc.hpp>
 
 namespace {
 

@@ -1,4 +1,4 @@
-#include <aoc.hpp>
+#include <aoc/aoc.hpp>
 
 int main(int argc, char* argv[]) {
     auto& days = aoc::Days::get_days();
