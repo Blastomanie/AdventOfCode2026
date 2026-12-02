@@ -15,6 +15,6 @@ It contains my [AdventOfCode library](https://github.com/Blastomanie/aoc-lib) an
 
 ## How to use it
 
-There're two commands to run the code :
+There are two commands to run the code :
 - dayxx : run only the dayxx
 - all : run all days
