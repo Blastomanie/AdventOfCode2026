@@ -5,26 +5,28 @@ int main(int argc, char* argv[]) {
 
     if (argc < 2) {
         std::cerr << "No day has been specified!\n";
+        std::cerr << "Usage: " << argv[0] << " <dayXX|all>\n";
         return EXIT_FAILURE;
     }
 
     if (std::string(argv[1]) == "all") {
-        for (auto it = days.begin(); it != days.end(); it++) {
-            std::cout << "_________" << it->first << "_________\n";
-            it->second()->run();
+        for (const auto& [day_name, day] : days) {
+            std::cout << "_________" << day_name << "_________\n";
+            day()->run();
         }
 
         return EXIT_SUCCESS;
     }
 
-    auto day = days.find(argv[1]);
+    auto it = days.find(argv[1]);
 
-    if (day == days.end()) {
+    if (it == days.end()) {
         std::cerr << argv[1] << " is not a correct day name!\n";
         return EXIT_FAILURE;
     }
     
-    day->second()->run();
+    auto day = it->second;
+    day()->run();
 
     return EXIT_SUCCESS;
 }

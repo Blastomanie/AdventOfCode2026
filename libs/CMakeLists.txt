@@ -1,2 +1,4 @@
 add_subdirectory(aoc-lib)
-add_subdirectory(ogl)
+if(WITH_OGL)
+    add_subdirectory(ogl)
+endif()

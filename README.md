@@ -6,11 +6,11 @@ It contains my [AdventOfCode library](https://github.com/Blastomanie/aoc-lib) an
 
 ## Installation
 
-    git clone --recurse-submodules git@github.com/Blastomanie/aoc-template
+    git clone --recurse-submodules https://github.com/Blastomanie/AdventOfCode2026.git
 
 ## Build
 
-    cmake -S . -B build
+    cmake -S . -B build # -DWITH_OGL=ON to compile with OpenGL library
     cmake --build build -j
 
 ## How to use it
@@ -18,3 +18,15 @@ It contains my [AdventOfCode library](https://github.com/Blastomanie/aoc-lib) an
 There are two commands to run the code :
 - dayxx : run only the dayxx
 - all : run all days
+
+```bash
+./build/main <dayxx|all>
+```
+
+## Time Results
+
+| Day | Part 1 | Part 2 |
+| :---: | :----: | :---: |
+| 1 | 0.2 ms | 0.16 ms |
+| 2 | 4 us | 1 us |
+| 3 | 0.1 ms | 6 ms |

@@ -6,17 +6,31 @@ class Day02 : public aoc::Day {
 public:
 
     void run() override {
-        auto test = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test.txt", parse);
+        auto test_part1_1 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part1_1.txt", parse);
+        auto test_part1_2 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part1_2.txt", parse);
+        auto test_part1_3 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part1_3.txt", parse);
+        auto test_part1_4 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part1_4.txt", parse);
+
+        auto test_part2_1 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part2_1.txt", parse);
+        auto test_part2_2 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part2_2.txt", parse);
+        auto test_part2_3 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part2_3.txt", parse);
+        auto test_part2_4 = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/test_part2_4.txt", parse);
         auto input = aoc::parse_input<std::string>(std::string(INPUTS_DIR) + "/day_02/input.txt", parse);
         
         // PART 1 
 
-        // aoc::check_test(part_1, 11, test);
+        aoc::check_test(part_1, 16, test_part1_1);
+        aoc::check_test(part_1, 11, test_part1_2);
+        aoc::check_test(part_1, 30, test_part1_3);
+        aoc::check_test(part_1, 35, test_part1_4);
         aoc::show_result(part_1, 1, input);
 
         // PART 2
 
-        // aoc::check_test(part_2, 103, test);
+        aoc::check_test(part_2, 32, test_part2_1);
+        aoc::check_test(part_2, 33, test_part2_2);
+        aoc::check_test(part_2, 55, test_part2_3);
+        aoc::check_test(part_2, 103, test_part2_4);
         aoc::show_result(part_2, 2, input);
     }
 

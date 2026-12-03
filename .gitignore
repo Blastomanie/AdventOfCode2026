@@ -1,3 +1,3 @@
 /build
 /.vscode
-/inputs
+/inputs/*/input.txt
