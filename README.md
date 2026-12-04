@@ -30,3 +30,4 @@ There are two commands to run the code :
 | 1 | 0.2 ms | 0.16 ms |
 | 2 | 4 us | 1 us |
 | 3 | 0.1 ms | 6 ms |
+| 4 | 0.17 ms | 6 ms |
