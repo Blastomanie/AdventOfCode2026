@@ -1,5 +1,4 @@
 #include <aoc/aoc.hpp>
-#include <set>
 
 namespace {
 
