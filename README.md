@@ -32,3 +32,4 @@ There are two commands to run the code :
 | 3 | 0.1 ms | 6 ms |
 | 4 | 0.17 ms | 6 ms |
 | 5 | 0.6 ms | 3.7 ms |
+| 6 | 0.7 ms | 0.6 ms |
