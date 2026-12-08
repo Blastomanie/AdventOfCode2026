@@ -17,6 +17,7 @@ if(WITH_OGL)
 endif()
 
 add_subdirectory(libs)
+find_package(Eigen3 3.3 REQUIRED)
 
 file(GLOB DAY_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/src/day*.cpp)
 
@@ -27,6 +28,7 @@ add_executable(main
 
 target_link_libraries(main PRIVATE
     aoc
+    Eigen3::Eigen
 )
 
 if(WITH_OGL)
