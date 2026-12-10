@@ -25,13 +25,14 @@ There are two commands to run the code :
 
 ## Time Results
 
-| Day | Part 1 | Part 2 |
-| :---: | :----: | :---: |
-| 1 | 0.2 ms | 0.16 ms |
-| 2 | 4 us | 1 us |
-| 3 | 0.1 ms | 6 ms |
-| 4 | 0.17 ms | 6 ms |
-| 5 | 0.6 ms | 3.7 ms |
-| 6 | 0.7 ms | 0.6 ms |
-| 7 | 0.12 ms | 65 ms |
-| 8 | 4 us | 1 us |
+| Day | Part 1 | Part 2 | addons |
+| :---: | :----: | :---: | :---: |
+| 1 | 0.2 ms | 0.16 ms | |
+| 2 | 4 us | 1 us | |
+| 3 | 0.1 ms | 6 ms | |
+| 4 | 0.17 ms | 6 ms | |
+| 5 | 0.6 ms | 3.7 ms | |
+| 6 | 0.7 ms | 0.6 ms | |
+| 7 | 0.12 ms | 65 ms | (need to add a gauss solver to the aoc_lib) |
+| 8 | 4 us | 1 us | |
+| 9 | 10 ms | 0.3 s | (need to add a grid manipulator to the aoc_lib) |
